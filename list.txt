@@ -8,3 +8,4 @@ bier
 mehl
 weizenbier
 schokolade 2x
+kartoffeln
